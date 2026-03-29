@@ -49,7 +49,7 @@ supply chains plus its own sources and builds.
 
 [build]: #build-model
 [distribution]: #distribution-model
-[SLSA Provenance]: /provenance/v1
+[SLSA Provenance]: /v1.2/provenance
 
 ### Roles
 
